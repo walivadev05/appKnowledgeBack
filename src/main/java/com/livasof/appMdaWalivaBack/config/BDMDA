@@ -1,0 +1,78 @@
+
+--INSERCIONES DE SISTEMA
+
+    INSERT INTO public.sistema(	id_sistema, description, estadoreg)
+    	VALUES (1, 'BRIDGE-BMC',true);
+
+    	INSERT INTO public.sistema(	id_sistema, description, estadoreg)
+    	VALUES (2, 'BRIDGE-BMT',true);
+
+    	INSERT INTO public.sistema(	id_sistema, description, estadoreg)
+    	VALUES (3, 'BRIDGE-AV',true);
+
+    	INSERT INTO public.sistema(	id_sistema, description, estadoreg)
+    	VALUES (4, 'PROMO',true);
+
+    	INSERT INTO public.sistema(id_sistema, description, estadoreg)
+        VALUES (5, 'BANTOTAL',true);
+
+        INSERT INTO public.sistema(id_sistema, description, estadoreg)
+        VALUES (6, 'BRIDGE-POS',true);
+
+--INSERCIONES DE CATEGORIA
+   INSERT INTO public.categoria(id_categoria, description, estadoreg)
+      VALUES (1, 'CAMPAÑA',true);
+      INSERT INTO public.categoria(id_categoria, description, estadoreg)
+      VALUES (2, 'STOCK',true);
+      INSERT INTO public.categoria(id_categoria, description, estadoreg)
+      VALUES (3, 'SKU',true);
+      INSERT INTO public.categoria(id_categoria, description, estadoreg)
+      VALUES (4, 'VENTA',true);
+
+
+
+--INSERCIONES DE PARAMETRO
+SELECT idparametro, correlativo, descripcion, estadoreg, fechamod, fechareg, prefijo, titulo
+	FROM public.parametro;
+
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(1,0,'Base Datos','descripcion base de datos',true,'21/05/2023','21/05/2023')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(1,1,'FIX','Base Datos',true,'21/05/2023','21/05/2023')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(1,2,'SQL','Base Datos',true,'21/05/2023','21/05/2023')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(1,3,'AS400','Base Datos',true,'21/05/2023','21/05/2023')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(1,4,'MONGO','Base Datos',true,'21/05/2023','21/05/2023')
+
+--DROPEO DE TABLAS
+
+drop table archivo_krecord;
+drop table kpicture;
+drop table krecord;
+drop table categoria;
+drop table nota;
+drop table rconsulta;
+drop table sistema;
+drop table parametro;
+
+/*
+delete FROM krecord;
+delete FROM archivo_krecord ;
+delete FROM nota;
+delete from rconsulta
+*/
+SELECT * FROM archivo_krecord;
+SELECT * FROM krecord;
+SELECT * FROM kpicture;
+SELECT * FROM categoria;
+SELECT * FROM nota;
+SELECT * FROM rconsulta;
+SELECT * FROM sistema;
+SELECT * FROM parametro;
+
