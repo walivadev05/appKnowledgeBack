@@ -49,6 +49,9 @@ values(1,3,'AS400','Base Datos',true,'21/05/2023','21/05/2023')
 ;
 INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
 values(1,4,'MONGO','Base Datos',true,'21/05/2023','21/05/2023')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(1,5,'DB2','Base Datos',true,'21/05/2023','21/05/2023')
 
 --DROPEO DE TABLAS
 
