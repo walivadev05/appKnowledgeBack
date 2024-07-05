@@ -269,18 +269,18 @@ public class KrecordController {
     //***********************************************************************
 
 
-    @PostMapping(value ="/upload")
-    public Map<String,String> uploadFile(@RequestParam("file")MultipartFile multipartFile) {
-        String path = storageService.store(multipartFile);
-        String host = requestHttp.getRequestURL().toString().replace(requestHttp.getRequestURI(),"");
-        String url = ServletUriComponentsBuilder
-                .fromHttpUrl(host)
-                .path("/knowledge/descargar/")
-                .path(path)
-                .toUriString();
-
-        return Map.of("url",url);
-    }
+//    @PostMapping(value ="/upload")
+//    public Map<String,String> uploadFile(@RequestParam("file")MultipartFile multipartFile) {
+//        String path = storageService.store(multipartFile);
+//        String host = requestHttp.getRequestURL().toString().replace(requestHttp.getRequestURI(),"");
+//        String url = ServletUriComponentsBuilder
+//                .fromHttpUrl(host)
+//                .path("/knowledge/descargar/")
+//                .path(path)
+//                .toUriString();
+//
+//        return Map.of("url",url);
+//    }
 
     @GetMapping(value="/descargar/{filename}")
     public ResponseEntity<Resource> getFile(@PathVariable String filename) throws IOException {
