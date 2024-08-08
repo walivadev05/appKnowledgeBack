@@ -1,0 +1,30 @@
+<soapenv:Envelope
+    xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+    <soapenv:Body>
+        <ns2:RegistrarLiquidRemesaRequest
+            xmlns:ns2="urn:grupoefe.com:gea:bridge:fi:registrar_liquid_remesa">
+            <transaction_id>50090M915-1</transaction_id>
+            <item>
+                <id_ntra_bridge_org>5009</id_ntra_bridge_org>
+                <id_ntra_bridge>5009</id_ntra_bridge>
+                <cod_sociedad>1000</cod_sociedad>
+                <fec_contable>2022-10-07</fec_contable>
+                <fec_documento>2022-10-07</fec_documento>
+                <cod_caja>0</cod_caja>
+                <nom_usuario>70430443</nom_usuario>
+                <cod_tienda>M915-5009</cod_tienda>
+                <cod_operacion>30237</cod_operacion>
+                <num_cuenta_banco>00110910780100155025</num_cuenta_banco>
+                <mon_importe>53980.00</mon_importe>
+                <cod_moneda>1</cod_moneda>
+                <tip_cambio>0.00</tip_cambio>
+                <des_glosa>REMESAS CAUDALES</des_glosa>
+                <cod_concepto>295</cod_concepto>
+                <id_terminal_bridge>0</id_terminal_bridge>
+                <flg_faltante>0</flg_faltante>
+                <imp_faltante>0</imp_faltante>
+                <key_operacion>ComprobanteCentral</key_operacion>
+            </item>
+        </ns2:RegistrarLiquidRemesaRequest>
+    </soapenv:Body>
+</soapenv:Envelope>
