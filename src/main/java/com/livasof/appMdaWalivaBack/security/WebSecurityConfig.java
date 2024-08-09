@@ -49,11 +49,12 @@ public class WebSecurityConfig {
                 .csrf(AbstractHttpConfigurer::disable)
                 .authorizeHttpRequests(req -> req
                         .requestMatchers("/login").permitAll()
-                        //.requestMatchers("/patients/**").permitAll()
+                        .requestMatchers("/knowledge/descargar/**").permitAll()
+                        //.requestMatchers("/knowledge/**").permitAll()
                         .anyRequest().authenticated()
                 )
-                .httpBasic(Customizer.withDefaults())
-                .formLogin(AbstractHttpConfigurer::disable)
+                .httpBasic(Customizer.withDefaults()) //seguridad basica
+                .formLogin(AbstractHttpConfigurer::disable) //deshabilitar el logueo
                 .exceptionHandling(e -> e.authenticationEntryPoint(jwtAuthenticationEntryPoint))
                 .sessionManagement(Customizer.withDefaults());
 
