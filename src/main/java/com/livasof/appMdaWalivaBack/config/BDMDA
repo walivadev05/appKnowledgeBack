@@ -79,3 +79,38 @@ SELECT * FROM rconsulta;
 SELECT * FROM sistema;
 SELECT * FROM parametro;
 
+
+
+select * from usuario u ;
+select * from usuario_role ur;
+select * from "role" r;
+select * from menu m ;
+select * from menu_role mr  ;
+
+INSERT INTO menu(id_menu, name, icon, url) VALUES (1, 'dashboard', 'table_restaurant', '/pages/dashboard');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (2, 'Reg Conocimiento', 'assignment', '/pages/knowledge');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (3, 'Query', 'table_restaurant', '/pages/rconsulta');
+
+
+
+INSERT INTO menu(id_menu, name, icon, url) VALUES (3, 'Registrar E.', 'insert_drive_file', '/consulta-especial');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (4, 'Especialiades', 'star_rate', '/especialidad');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (5, 'M�dicos', 'healing', '/medico');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (6, 'Examenes', 'assignment', '/examen');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (7, 'Pacientes', 'accessibility', '/paciente');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (8, 'Reportes', 'assessment', '/reporte');
+
+INSERT INTO menu_role (id_menu, id_role) VALUES (1, 1);
+INSERT INTO menu_role (id_menu, id_role) VALUES (2, 1);
+INSERT INTO menu_role (id_menu, id_role) VALUES (3, 1);
+
+INSERT INTO menu_role (id_menu, id_role) VALUES (1, 2);
+INSERT INTO menu_role (id_menu, id_role) VALUES (3, 2);
+
+
+select m.* from menu_role mr
+            inner join usuario_role ur on ur.id_role = mr.id_role
+            inner join menu m on m.id_menu = mr.id_menu
+            inner join usuario u on u.id_usuario = ur.id_usuario
+            where u.username = 'waliva@gmail.com'
+
