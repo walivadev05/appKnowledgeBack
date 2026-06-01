@@ -1,0 +1,40 @@
+1. Descartar transacciones de la tienda cerrada
+SE SQLBMCGP
+GO
+update replication_inbox_detail
+set replication_inbox_detail.replication_status = 'ERROR',
+replication_inbox_detail.result_notes = 'TIENDA CERRADA ' + CONVERT(CHAR(10),  GETDATE(), 120)
+WHERE replication_inbox_detail.replication_status = 'PENDING'
+AND STORE_ID IN (select ID_STR_RT from PA_STR_RTL where cd_STR_RT IN
+('XXXX'));  --Donde XXXX corresponde al código SAP de la tienda cerrada
+
+-- 2 realizar backup del registro replication_store
+SELECT * INTO replication_store_BKP_XXXXXXXX
+FROM replication_store where store_id IN(
+select ID_STR_RT from PA_STR_RTL where CD_STR_RT IN('XXXX')); --Donde XXXX corresponde al código SAP de la tienda cerrada y la fecha en el nombre de la tabla replication_store_BKP_XXXXXXXX
+
+--3. Eliminar tienda cerrada
+delete from replication_store where store_id IN(
+select ID_STR_RT from PA_STR_RTL where CD_STR_RT IN('XXXX'));  --Donde XXXX corresponde al código SAP de la tienda cerrada
+
+Reversión:
+-- 1. Revertir la actualización en replication_inbox_detail
+SE SQLBMCGP
+GO
+UPDATE replication_inbox_detail
+SET replication_inbox_detail.replication_status = 'PENDING',
+    replication_inbox_detail.result_notes = NULL
+WHERE replication_status = 'ERROR'
+AND STORE_ID IN (
+    SELECT ID_STR_RT
+    FROM PA_STR_RTL
+    WHERE cd_STR_RT = 'XXXX')
+AND result_notes like 'TIENDA CERRADA %'; --Donde XXXX corresponde al código SAP de la tienda cerrada
+
+-- 2. Revertir la actualización en replication_store
+SET IDENTITY_INSERT replication_store ON;
+      INSERT INTO replication_store (id, address, last_update, store_id) SELECT id, address, last_update, store_id FROM replication_store_BKP_XXXXXX;
+SET IDENTITY_INSERT replication_store OFF; --colocar la fecha en el nombre de la tabla utilizado en el paso 2 replication_store_BKP_XXXXXXXX
+
+-- Una vez realizadas las pruebas pertinentes eliminar tabla temporal:
+drop table replication_store_BKP_XXXXXXXX; --colocar la fecha en el nombre de la tabla utilizado en el paso 2 replication_store_BKP_XXXXXXXX

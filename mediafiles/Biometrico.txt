@@ -1,0 +1,180 @@
+======================================================================================================
+BIOMETRICO
+======================================================================================================
+
+--- LOG DEL BIOMETRICO - DB2 ---
+SELECT * FROM FEPRBTDB.eflws
+where eflwsprog='WS_BIOMETRICO'
+and eflwsfech = '20230802'
+and eflwsdate like '%40751956%'
+
+----
+
+SELECT * FROM FEPRBTDB.ESAD035 
+WHERE SAD035NOFI = 821 --AGENCIA SFI
+AND SAD035NDID = '77409616'
+ORDER BY SAD035NREX DESC;
+
+sad035clex = 1: MASIVA POR INICIO DE OPERACIONES (DADO POR ADMISION: Javier Carranza/Jackeline Espinoza)
+sad035clex = 2: EXCEPCION POR OPERACIONES (por preventa)
+
+
+--VERIFICAR DATOS DE USUARIO PARA BIOMETRICO
+SELECT * FROM FEPRBTDB.FSE046 WHERE UBUSER ='ERAFAEL';
+
+
+--VERIFICAR POR FECHA
+SELECT * FROM FEPRBTDB.ESAD035 
+WHERE SAD035NOFI = 529 --AGENCIA SFI  ya no par ala proxipedir ch
+and SAD035clex=2
+AND SAD035FPRO>='20230609'
+ORDER BY SAD035NREX DESC;
+
+interfaz 55
+
+UPDATE FEPRBTDB.ESAD035
+SET SAD035FINI = '20241127'
+	, SAD035HINI = '00:18:20'
+	, SAD035FFIN = '20241129'
+WHERE SAD035NREX = 342028;
+
+
+
+
+-----------------
+EXCEPCION MASIVO PARA BT
+-----------------
+insert into feprbtdb.esad035 (SAD035CLEX    ,SAD035TPEX    ,SAD035IDOP    ,SAD035TIOP    ,SAD035CAGE    ,SAD035NDID    ,SAD035FINI    ,
+SAD035HINI    ,SAD035FFIN    ,SAD035HFIN    ,SAD035DETU    ,SAD035EPOP    ,SAD035MRCB    ,SAD035FPRO    ,SAD035INBD    ,
+SAD035LOGI    ,SAD035ROLD    ,SAD035ROLA    ,SAD035HOST    ,SAD035USER    ,sad035nofi)
+  select SAD035CLEX    ,SAD035TPEX    ,SAD035IDOP    ,SAD035TIOP    ,SAD035CAGE    ,SAD035NDID    ,SAD035FINI    ,
+SAD035HINI    ,SAD035FFIN    ,SAD035HFIN    ,SAD035DETU    ,SAD035EPOP    ,SAD035MRCB    ,SAD035FPRO    ,SAD035INBD    ,
+SAD035LOGI    ,SAD035ROLD    ,SAD035ROLA    ,SAD035HOST    ,SAD035USER    ,sad001sfi
+  from feprbtdb.esad035,feprbtdb.esad001
+  where sad035nrex = 342009;
+
+
+
+--SAD037NPCL,
+INSERT INTO FEPRBTDB.ESAD037 ( SAD037NPRE, SAD037OPEF, SAD037OPZY, SAD037OVAL, SAD037CRRE, SAD037REST, SAD037NDOC, SAD037NOMB, SAD037APPA, SAD037APMA, SAD037FVIG, SAD037MREG, SAD037ESTA, SAD037TOPE, SAD037HOSS, SAD037TPER, SAD037MRCB, SAD037FPRO, SAD037LOGI, SAD037ROLD, SAD037ROLA, SAD037HOST, SAD037USER)
+VALUES ( '04909', 0, 0, 0, '8006', '0', '08713429', 'ARMANDO                                           ', 'MARCHINARES                                       ', 'ZEVALLOS                                          ', '', 0, 0, 2, 'Efectiva@Biometria                                                                                  ', 1, 0, '00000000', '', '', '', '', '74175721');
+
+ponerle fecha fin:
+
+update feprbtdb.esad035
+set sad035ffin = '20230124'
+where sad035nrex between  342043 and 343007
+and sad035clex = 1
+
+----------------
+DE BAJA 
+----------------
+update feprbtdb.esad035
+set sad035ffin = '20230124'
+where sad035nrex = 342009;
+
+
+  update feprbtdb.esad035
+  set sad035fini = '20230125'
+  where sad035nrex = 342009;
+
+  update feprbtdb.esad035
+  set sad035ffin = '20230127'
+  where sad035nrex = 342009;
+
+
+  --select * from feprbtdb.esad035 where sad035nrex = 342009;
+  
+  /*
+  select count(*) from feprbtdb.esad035 where sad035clex = 1
+  and SAD035FINI='20230125' and SAD035FFIN='20230127';*/
+
+
+/*select count(*) from feprbtdb.esad035 where sad035clex = 1
+and SAD035FINI='20230125' and SAD035FFIN='20230127'*/
+  
+update feprbtdb.esad035
+set sad035ffin = '20230124'
+where sad035nrex between  343316 and 344280
+and sad035clex = 1
+
+
+--BIOMETRICO--
+select *
+            from feprbtdb.eflws
+            where eflwsprog = 'WS_BIOMETRICO'
+            and eflwsfech = '20230208'
+            and eflwsdate like '%46432323%' --DRODRIGUEZS%'                 
+;
+
+
+======================================================
+PARA LAS EXPCECIONES MASIVAS EN BIOMETRICO
+======================================================
+admision@efectiva.com.pe
+copia:
+lrodriguez@efectiva.com.pe
+admisionbiometrico@efectiva.com.pe
+mvelazco@efectiva.com.pe
+
+
+
+
+
+RECIBIDO. DRIP: 10.168.15.60| DNI USUARIO: 46432323               
+RPTA LISTA LECTORES. CERR: 8003| DERR: 8003: Ocurrió un error al intentar conectar al webservice biomatch                                    
+
+
+DRIP: 169.254.68.175|CTDOC: ?|NTDOC: ?|NDOC: 42993643|NCLI: ?|ACLI: ?|AMCLI: ?|SELEC: ?|DNICA: ?|USER: ?|NUSER: ?|CREG: ?|NREG: ?|COFI: ?|NOFI: ?|CEMP: ?|NEMP: ?|CTIE: ?|NTIE: ?|CPRE: ?|TOPER: ?|NTOP: ?|CLIN: ?|NLIN: ?|MONTO: ?|FDES: ?|MOTEXC: ?|UEXC: ?|NUEXC: ?|CLEX: ?|DTEX: ?|HOSS: ?| IDDEDO:?                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+
+
+RPTA LISTA LECTORES. CERR: 8000| DERR: 8000: Todas las operaciones se efectuaron correctamente| N. LECTORES: 0       
+
+
+
+
+
+SELECT * FROM FEPRBTDB.ESAD035 WHERE SAD035NOFI = 914 
+AND SAD035NDID = '25427188'
+ORDER BY SAD035NREX DESC;
+
+
+SELECT * FROM FEPRBTDB.eflws
+where eflwsprog='WS_BIOMETRICO'
+and eflwsfech = '20230926'
+and eflwsdate like '%25427188%'
+
+
+RPTA MEJOR HUELLA COERROR: 8000| DERROR: 8000: 
+Todas las operaciones se efectuaron correctamente |CDER: |DDER:  |CIZQ: 6 |DIZQ: dedo pulgar izquierdo |CERR: 316 |DERR: 316: OK: Persona Identificada    
+
+y enfocate mas en tu chambaa percibo que estas decayendo y no dando la importancia que se merece a tu trabajo, ya varias veces estoy indicandote
+
+
+RMA255FYPG
+
+
+[10:13] Jose Alberto Gonzales Gallardo
+Efectiva@2030@.13
+
+wali@2027
+
+Buen dia @Jorge Cachay por favor necesito su apoyo con la atencion del issue I2453_ERROR EL NRO DE NOTA DE CREDITO NO EXISTE - CHOTA,
+ya que napse menciona el envio de la correccion,el usuario esta enviando correo y lo peor que hay otra tienda que ha reportado lo mismo 
+LC IQUITOS.
+
+
+SELECT * FROM FEPRBTDB.eflws
+where eflwsprog='WS_BIOMETRICO'
+and eflwsfech = '20240424'
+--and eflwsdate like '%40751956%'
+ORDER BY eflwscod DESC;
+
+
+RPTA LISTA LECTORES. CERR: 8000| DERR: 8000: Todas las operaciones se efectuaron correctamente| N. LECTORES: 1| RPTA SERIE LECTOR [1]: 293695083-1637I550560| RPTA CAPTURAR HUELLA (CRED) COERROR: 8002| DERROR:8002: Ocurrió una excepción try catch                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+
+
+RPTA LISTA LECTORES. CERR: 8000| DERR: 8000: Todas las operaciones se efectuaron correctamente| N. LECTORES: 1| RPTA SERIE LECTOR [1]: 293707416-1846I013896| 
+RPTA CAPTURAR HUELLA (CRED) COERROR: 8000| DERROR:8000: Todas las operaciones se efectuaron correctamente| SERIE LECTOR DEVUELTO: 293707416-1846I013896            
+
+8003: Ocurrió un error al intentar conectar al webservice biomatch                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              

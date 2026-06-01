@@ -30,10 +30,15 @@ public class NotaServiceImpl extends CRUDImpl<Nota,Integer> implements INotaServ
     }
 
     @Override
-    public List<Nota> listarNotasActivasPorKrecord(String ticket) {
+    public List<Nota> listarNotasActivasPorKrecord(Integer idKrecord) {
 
-        return repo.listarNotasActivasPorKrecord(ticket);
+        return repo.listarNotasActivasPorKrecord(idKrecord);
     }
 
+    @Override
+    public List<Nota> obtenerNotasMonitoreo(Integer idKrecord) {
+
+        return repo.obtenerNotasMonitoreo(idKrecord);
+    }
 
 }

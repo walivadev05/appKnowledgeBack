@@ -53,6 +53,128 @@ values(1,4,'MONGO','Base Datos',true,'21/05/2023','21/05/2023')
 INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
 values(1,5,'DB2','Base Datos',true,'21/05/2023','21/05/2023')
 
+
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(2,0,'Estado','Estado de registro de conocimiento',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(2,1,'RECURRENTE','Estado de registro de conocimiento',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(2,2,'DESARROLLO','Estado de registro de conocimiento',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(2,3,'MONITOREO','Estado de registro de conocimiento',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(2,4,'CERRADO','Estado de registro de conocimiento',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(2,5,'ERROR OPERATIVO','Estado de registro de conocimiento',true,'2025-09-27','2025-09-27')
+
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(2,6,'PUNTUAL','Estado de registro de conocimiento',true,'2025-09-27','2025-09-27')
+
+
+
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(3,0,'Analista Responsable','Analista Responsable',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(3,1,'CRISTHIAN AYASTA','Analista Responsable',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(3,2,'DIEGO VASQUEZ','Analista Responsable',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(3,3,'JESUS VASQUEZ','Analista Responsable',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(3,4,'WALTER LINARES','Analista Responsable',true,'2025-09-27','2025-09-27')
+
+
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(4,0,'','Analista Responsable',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(3,1,'CRISTHIAN AYASTA','Analista Responsable',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(3,2,'DIEGO VASQUEZ','Analista Responsable',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(3,3,'JESUS VASQUEZ','Analista Responsable',true,'2025-09-27','2025-09-27')
+
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(4,0,'tabla query','tabla query',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(4,1,'titulo','tabla query',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(4,2,'prevquery','tabla query',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(4,3,'primquery','tabla query',true,'2025-09-27','2025-09-27')
+;
+INSERT INTO parametro(prefijo,correlativo,titulo,descripcion,estadoreg,fechamod,fechareg)
+values(4,4,'sistema','tabla query',true,'2025-09-27','2025-09-27')
+
+
+=====INSERCION NOTA
+
+INSERT INTO nota(id_nota, descripcion, estadoreg, ticket, id_krecord)
+VALUES(nextval('nota_id_nota_seq'::regclass), 'PRUEBA 1', TRUE, '11222',279);
+
+INSERT INTO nota(id_nota, descripcion, estadoreg, ticket, id_krecord, tipo, fecha_reg)
+VALUES(nextval('nota_id_nota_seq'::regclass), 'PRUEBA 2', TRUE, '11122', 279, 2, '2024-07-01 11:30:23.000');
+
+update nota set tipo=2,fecha_reg= '2024-07-01 11:30:23.000' where id_krecord =279
+
+
+
+=========SEGURIDAD==============
+
+--INSERTAR USUARIO
+SELECT id_usuario, enabled, "password", username FROM public.usuario;
+INSERT INTO public.usuario (id_usuario, enabled, "password", username) VALUES(2, true, '$2a$10$ju20i95JTDkRa7Sua63JWOChSBc0MNFtG/6Sps2ahFFqN.HCCUMW.', 'walter');
+INSERT INTO public.usuario (id_usuario, enabled, "password", username) VALUES(1, true, '$2a$10$ju20i95JTDkRa7Sua63JWOChSBc0MNFtG/6Sps2ahFFqN.HCCUMW.', 'wali');
+
+--INSERTAR ROLE
+
+INSERT INTO public."role" (id_role, description, "name") VALUES(0, 'Administrador', 'ADMIN');
+INSERT INTO public."role" (id_role, description, "name") VALUES(0, 'Usuario', 'USER');
+INSERT INTO public."role" (id_role, description, "name") VALUES(0, 'Adminsitrador de base de datos', 'DBA');
+
+--INSERTAR USUARIO ROL
+INSERT INTO public.usuario_role (id_usuario, id_role) VALUES(1, 1);
+INSERT INTO public.usuario_role (id_usuario, id_role) VALUES(1, 3);
+INSERT INTO public.usuario_role (id_usuario, id_role) VALUES(2, 2);
+
+--INSERTAR MENU
+INSERT INTO menu(id_menu, name, icon, url) VALUES (1, 'dashboard', 'table_restaurant', '/pages/dashboard');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (2, 'Reg Conocimiento', 'assignment', '/pages/knowledge');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (3, 'Query', 'table_restaurant', '/pages/rconsulta');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (4, 'Monitoreo', 'assessment', '/pages/monitoreo');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (5, 'Logro', 'assessment', '/pages/logro');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (6, 'Consulta', 'assessment', '/pages/consulta');
+INSERT INTO menu(id_menu, name, icon, url) VALUES (7, 'Consulta Query', 'assessment', '/pages/consulta-query');
+
+--INSERTAR MENU ROL
+
+INSERT INTO menu_role (id_menu, id_role) VALUES (1, 1);
+INSERT INTO menu_role (id_menu, id_role) VALUES (2, 1);
+INSERT INTO menu_role (id_menu, id_role) VALUES (3, 1);
+INSERT INTO menu_role (id_menu, id_role) VALUES (4, 1);
+INSERT INTO menu_role (id_menu, id_role) VALUES (5, 1);
+INSERT INTO menu_role (id_menu, id_role) VALUES (6, 1);
+INSERT INTO menu_role (id_menu, id_role) VALUES (7, 1);
+
+INSERT INTO menu_role (id_menu, id_role) VALUES (1, 2);
+INSERT INTO menu_role (id_menu, id_role) VALUES (3, 2);
+
+
+
 --DROPEO DE TABLAS
 
 drop table archivo_krecord;
@@ -79,19 +201,11 @@ SELECT * FROM rconsulta;
 SELECT * FROM sistema;
 SELECT * FROM parametro;
 
-
-
 select * from usuario u ;
 select * from usuario_role ur;
-select * from "role" r;
+select * from role r;
 select * from menu m ;
 select * from menu_role mr  ;
-
-INSERT INTO menu(id_menu, name, icon, url) VALUES (1, 'dashboard', 'table_restaurant', '/pages/dashboard');
-INSERT INTO menu(id_menu, name, icon, url) VALUES (2, 'Reg Conocimiento', 'assignment', '/pages/knowledge');
-INSERT INTO menu(id_menu, name, icon, url) VALUES (3, 'Query', 'table_restaurant', '/pages/rconsulta');
-
-
 
 INSERT INTO menu(id_menu, name, icon, url) VALUES (3, 'Registrar E.', 'insert_drive_file', '/consulta-especial');
 INSERT INTO menu(id_menu, name, icon, url) VALUES (4, 'Especialiades', 'star_rate', '/especialidad');
@@ -100,17 +214,29 @@ INSERT INTO menu(id_menu, name, icon, url) VALUES (6, 'Examenes', 'assignment', 
 INSERT INTO menu(id_menu, name, icon, url) VALUES (7, 'Pacientes', 'accessibility', '/paciente');
 INSERT INTO menu(id_menu, name, icon, url) VALUES (8, 'Reportes', 'assessment', '/reporte');
 
-INSERT INTO menu_role (id_menu, id_role) VALUES (1, 1);
-INSERT INTO menu_role (id_menu, id_role) VALUES (2, 1);
-INSERT INTO menu_role (id_menu, id_role) VALUES (3, 1);
 
-INSERT INTO menu_role (id_menu, id_role) VALUES (1, 2);
-INSERT INTO menu_role (id_menu, id_role) VALUES (3, 2);
-
+---------QUERYSS------------
 
 select m.* from menu_role mr
             inner join usuario_role ur on ur.id_role = mr.id_role
             inner join menu m on m.id_menu = mr.id_menu
             inner join usuario u on u.id_usuario = ur.id_usuario
             where u.username = 'waliva@gmail.com'
+
+--order by
+select * from categoria ca where ca.estadoreg = true order by ca.description  asc
+
+select * from Sistema si where si.estadoreg = true order by si.description  asc
+
+--agregar columnas
+ALTER TABLE krecord ADD COLUMN chk_solucionado BOOLEAN DEFAULT FALSE
+ALTER TABLE krecord ADD COLUMN check_seg BOOLEAN DEFAULT FALSE
+ALTER TABLE nota ADD COLUMN tipo Integer
+ALTER table nota ADD column fecha_reg timestamp(6)
+ALTER TABLE krecord ADD COLUMN id_estado Integer default 1
+ALTER TABLE krecord ADD COLUMN id_responsable Integer default 1
+ALTER TABLE krecord ADD COLUMN estadoreg Boolean default true
+
+--update
+update  krecord set check_seg = true where id_krecord=275
 

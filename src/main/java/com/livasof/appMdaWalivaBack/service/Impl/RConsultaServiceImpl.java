@@ -11,8 +11,9 @@ import java.util.List;
 
 @Service
 @RequiredArgsConstructor
-public class RConsultaServiceImpl extends CRUDImpl<RConsulta,Integer> implements IRConsultaService {
+public class RConsultaServiceImpl extends CRUDImpl<RConsulta, Integer> implements IRConsultaService {
     private final IRConsultaRepo repo;
+
     @Override
     protected IGenericRepo<RConsulta, Integer> getRepo() {
         return repo;
@@ -27,5 +28,29 @@ public class RConsultaServiceImpl extends CRUDImpl<RConsulta,Integer> implements
     public List<RConsulta> listaRConsultaActivas() {
 
         return repo.listaRConsultaActivas();
+    }
+
+    @Override
+    public List<RConsulta> busquedadQueryTitulo(String titulo) {
+        return repo.busquedadQueryTitulo(titulo);
+    }
+
+    @Override
+    public List<RConsulta> busquedadQueryPorCampo(String campo, String filtro) {
+
+        switch (campo) {
+            case "titulo":
+                return repo.busquedadQueryTitulo(filtro);
+            case "prevquery":
+                return repo.busquedadQueryPorPrevQuery(filtro);
+            case "primquery":
+                return repo.busquedadQueryPrimQuery(filtro);
+            case "Base":
+                return repo.busquedadQueryBaseDatos(filtro);
+            default:
+                throw new RuntimeException(
+                        "Campo inválido"
+                );
+        }
     }
 }

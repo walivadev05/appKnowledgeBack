@@ -6,6 +6,8 @@ import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.NoArgsConstructor;
 
+import java.time.LocalDateTime;
+
 
 @Data
 @NoArgsConstructor
@@ -27,4 +29,14 @@ public class Nota {
 
     @Column(name = "estadoreg",nullable = false)
     private Boolean estadoreg ;
+
+    @Column(name = "idKrecord",nullable = false)
+    private Integer idKrecord ;
+
+    @Column(name = "tipo",nullable = false)
+    private Integer tipo ;
+
+    @Column(name = "fechaReg",nullable = false)
+    private LocalDateTime fechaReg;
+
 }

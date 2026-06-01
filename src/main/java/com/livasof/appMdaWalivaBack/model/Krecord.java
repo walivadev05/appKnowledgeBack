@@ -43,6 +43,12 @@ public class Krecord {
     @Column(name = "fechaReg",nullable = false)
     private LocalDateTime fechaReg;
 
+    @Column(name = "check_seg",nullable = false)
+    private Boolean check_seg = false;
+
+    @Column(name = "chk_solucionado",nullable = false)
+    private Boolean chk_solucionado = false;
+
     @ManyToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "id_consulta", nullable = false, foreignKey = @ForeignKey(name = "FK_CONSULT_RCONSULTA"))
     private RConsulta rConsulta;
@@ -59,6 +65,18 @@ public class Krecord {
     @JoinColumn(name = "id_parametro", nullable = false, foreignKey = @ForeignKey(name = "FK_CONSULT_PARAMETRO"))
     private Parametro parametro;
 
+    @ManyToOne
+    @JoinColumn(name = "id_estado", nullable = false, foreignKey = @ForeignKey(name = "FK_ESTADO_PARAMETRO"))
+    private Parametro estado;
+
+    @ManyToOne
+    @JoinColumn(name = "id_responsable", nullable = false, foreignKey = @ForeignKey(name = "FK_RESPONSABLE_PARAMETRO"))
+    private Parametro responsable;
+
+    @Column(name = "estadoreg",nullable = false)
+    private Boolean estadoreg ;
+
+
     //@OneToMany(mappedBy = "Krecord", cascade = CascadeType.ALL,orphanRemoval = true,
     //CascadeType.ALL: cuando esta habilitado registra en esta tabla, sino lo consideramos esta propiedad
     //  no registraria tabla ArchivoKrecord
@@ -67,10 +85,6 @@ public class Krecord {
     //en true: Al actualizar  elimina registros asignados para esta relacion tabla ArchivoKrecord
     @OneToMany(mappedBy = "Krecord",cascade = CascadeType.ALL,orphanRemoval = false, fetch = FetchType.LAZY)
     private List<ArchivoKrecord> listArchivoKrecord;
-
-
-
-
 
 }
 

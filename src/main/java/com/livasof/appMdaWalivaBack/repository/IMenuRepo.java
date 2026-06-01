@@ -14,6 +14,7 @@ public interface IMenuRepo extends IGenericRepo<Menu, Integer> {
             inner join menu m on m.id_menu = mr.id_menu 
             inner join usuario u on u.id_usuario = ur.id_usuario
             where u.username = :username
+            order by id_menu
         """, nativeQuery = true)
     List<Menu> getMenusByUsername(@Param("username") String username);
 }

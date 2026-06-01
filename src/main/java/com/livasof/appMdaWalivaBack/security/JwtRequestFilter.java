@@ -22,7 +22,6 @@ public class JwtRequestFilter extends OncePerRequestFilter {
     //OncePerRequestFilter : clase abstracta que va interceptar cada peticiion http de mi proyecto, con el objetivo que pueda evaluar.
 
     private final JwtTokenUtil jwtTokenUtil;
-
     private final JwtUserDetailsService jwtUserDetailsService;
 
     @Override
@@ -47,7 +46,6 @@ public class JwtRequestFilter extends OncePerRequestFilter {
 
         if (username != null) {
             UserDetails userDetails = this.jwtUserDetailsService.loadUserByUsername(username);
-
             if (jwtTokenUtil.validateToken(jwtToken, userDetails)) {
                 UsernamePasswordAuthenticationToken userPassAuthToken = new UsernamePasswordAuthenticationToken(
                         userDetails, null, userDetails.getAuthorities());

@@ -50,7 +50,7 @@ public class WebSecurityConfig {
                 .authorizeHttpRequests(req -> req
                         .requestMatchers("/login").permitAll()
                         .requestMatchers("/knowledge/descargar/**").permitAll()
-                        //.requestMatchers("/knowledge/**").permitAll()
+                        .requestMatchers("/knowledge/**").permitAll()
                         .anyRequest().authenticated()
                 )
                 .httpBasic(Customizer.withDefaults()) //seguridad basica

@@ -57,6 +57,14 @@ public class KrecordController {
         return new ResponseEntity<>(obj,HttpStatus.OK);
     }
 
+    @GetMapping(value="/obtenerConocimientoPorIdKrecord/{idKrecord}")
+    public ResponseEntity<Krecord> obtenerConocimientoPorIdKrecord(@PathVariable("idKrecord") Integer idKrecord){
+        Krecord obj = this.service.obtenerConocimientoPorIdKrecord(idKrecord);
+        return new ResponseEntity<>(obj,HttpStatus.OK);
+    }
+
+
+
     @PostMapping
     public ResponseEntity<Krecord> save(@RequestBody Krecord krecord){
         Krecord obj = this.service.save(krecord);
@@ -73,6 +81,7 @@ public class KrecordController {
         Krecord obj = this.service.update(krecord,id);
         return new ResponseEntity<>(obj,HttpStatus.OK);
     }
+
 
     @DeleteMapping(value="/{id}")
     public ResponseEntity<Void> delete(@PathVariable("id") Integer id){
@@ -295,5 +304,67 @@ public class KrecordController {
                 .body(file);
     }
 
+    //***********************************************************************
+    //LOGICA MONITOREO DE INCIDENCIAS
+    //***********************************************************************
+
+    @GetMapping(value="/listadoTicketsMonitoreo")
+    public ResponseEntity<List<Krecord>> listadoTicketsMonitoreo(){
+        List<Krecord> lstTable =  this.service.listadoTicketsMonitoreo();
+        return new ResponseEntity<>(lstTable, HttpStatus.OK);
+    }
+
+
+
+    @PutMapping("/actualizarEstadoKnowledge/{idKrecord}/{id_estado}/{id_responsable}")
+    public ResponseEntity<Void> actualizarEstadoKnowledge(@PathVariable("idKrecord") Integer idKrecord,@PathVariable("id_estado") Integer id_estado,@PathVariable("id_responsable") Integer id_responsable ) throws Exception {
+        this.service.actualizarEstadoKnowledge(idKrecord,id_estado,id_responsable);
+        return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+    }
+
+    @GetMapping(value="/buscarPorSistema/{idSistema}")
+    public ResponseEntity<List<Krecord>> buscarPorSistema(@PathVariable("idSistema") Integer idSistema){
+        List<Krecord> lstTable =  this.service.buscarPorSistema(idSistema);
+        return new ResponseEntity<>(lstTable, HttpStatus.OK);
+    }
+
+    @PutMapping("/deshabilitarKrecord/{idKrecord}")
+    public ResponseEntity<Void> deshabilitarKrecord(@PathVariable("idKrecord") Integer idKrecord) throws Exception {
+        this.service.deshabilitarKrecord(idKrecord);
+        return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+    }
+
+    @GetMapping(value="/listadoTicketsActivos")
+    public ResponseEntity<List<Krecord>> listadoTicketsActivos(){
+        List<Krecord> lstTable =  this.service.listadoTicketsActivos();
+        return new ResponseEntity<>(lstTable, HttpStatus.OK);
+    }
+
+    @PutMapping("/actualizarChekMonitoreoKrecord/{idKrecord}")
+    public ResponseEntity<Void> actualizarChekMonitoreoKrecord(@PathVariable("idKrecord") Integer idKrecord) throws Exception {
+        this.service.actualizarChekMonitoreoKrecord(idKrecord);
+        return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+    }
+
+    @PutMapping("/actualizarChkSolucionMonitoreoKrecord/{idKrecord}")
+    public ResponseEntity<Void> actualizarChkSolucionMonitoreoKrecord(@PathVariable("idKrecord") Integer idKrecord) throws Exception {
+        this.service.actualizarChkSolucionMonitoreoKrecord(idKrecord);
+        return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+    }
+
+    @GetMapping(value="/listadoTicketsLogros")
+    public ResponseEntity<List<Krecord>> listadoTicketsLogros(){
+        List<Krecord> lstTable =  this.service.listadoTicketsLogros();
+        return new ResponseEntity<>(lstTable, HttpStatus.OK);
+    }
+
+    //OBTENER REGISTRO DE CONOCIMIENTO POR TITULO
+    @GetMapping(value="/busquedadTicketTitulo/{titleError}")
+    public ResponseEntity<List<Krecord>> busquedadTicketTitulo(@PathVariable("titleError") String titleError){
+        List<Krecord> lstTable =  this.service.busquedadTicketTitulo(titleError);
+        return new ResponseEntity<>(lstTable, HttpStatus.OK);
+    }
+
 
 }
+

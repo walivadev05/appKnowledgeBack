@@ -2,6 +2,7 @@ package com.livasof.appMdaWalivaBack.controller;
 
 
 import com.livasof.appMdaWalivaBack.dto.RConsultaDTO;
+import com.livasof.appMdaWalivaBack.model.Krecord;
 import com.livasof.appMdaWalivaBack.model.RConsulta;
 import com.livasof.appMdaWalivaBack.service.IRConsultaService;
 import lombok.RequiredArgsConstructor;
@@ -76,10 +77,18 @@ public class RConsultarController {
 
     private RConsulta convertToEntity(RConsultaDTO dto){ return mapper.map(dto, RConsulta.class); }
 
+    //OBTENER REGISTRO DE QUERY POR TITULO
+    @GetMapping(value="/busquedadQueryTitulo/{titulo}")
+    public ResponseEntity<List<RConsulta>> busquedadQueryTitulo(@PathVariable("titulo") String titulo){
+        List<RConsulta> lstTable =  this.service.busquedadQueryTitulo(titulo);
+        return new ResponseEntity<>(lstTable, HttpStatus.OK);
+    }
 
-
-
-
-
+    //Busquedad de registro por campo y texto determinado
+@GetMapping(value="/busquedadQueryPorCampo/{campo}/{filtro}")
+public ResponseEntity<List<RConsulta>> busquedadQueryPorCampo(@PathVariable("campo") String campo,@PathVariable("filtro") String filtro){
+    List<RConsulta> lstTable =  this.service.busquedadQueryPorCampo(campo,filtro);
+    return new ResponseEntity<>(lstTable, HttpStatus.OK);
+}
 
 }

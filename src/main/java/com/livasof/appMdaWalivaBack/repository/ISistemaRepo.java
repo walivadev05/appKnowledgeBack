@@ -9,6 +9,6 @@ import java.util.List;
 
 public interface ISistemaRepo extends IGenericRepo<Sistema,Integer>{
 
-    @Query(value = "select * from Sistema si where si.estadoreg = true order by si.id_sistema asc",nativeQuery = true)
+    @Query(value = "select * from Sistema si where si.estadoreg = true order by si.description asc",nativeQuery = true)
     List<Sistema> listarSistemaActivas();
 }

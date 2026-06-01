@@ -1,0 +1,3502 @@
+Received: from SCZP152MB5774.LAMP152.PROD.OUTLOOK.COM (2603:10d6:300:26::13)
+ by CPWP152MB6398.LAMP152.PROD.OUTLOOK.COM with HTTPS; Tue, 14 Oct 2025
+ 15:13:00 +0000
+Received: from SCZP152MB7499.LAMP152.PROD.OUTLOOK.COM (2603:10d6:300:d9::8) by
+ SCZP152MB5774.LAMP152.PROD.OUTLOOK.COM (2603:10d6:300:26::13) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.20.9203.13; Tue, 14 Oct 2025 15:12:57 +0000
+Received: from SCZP152MB7499.LAMP152.PROD.OUTLOOK.COM
+ ([fe80::93a2:e99e:c2e2:1cd3]) by SCZP152MB7499.LAMP152.PROD.OUTLOOK.COM
+ ([fe80::93a2:e99e:c2e2:1cd3%4]) with mapi id 15.20.9228.009; Tue, 14 Oct 2025
+ 15:12:57 +0000
+From: Jose Augusto Vicente Mejia <jvicente@efe.com.pe>
+To: Diego Vasquez Araujo <dvasqueza@efe.com.pe>, Ope Especiales
+	<ope.especiales@efectiva.com.pe>,
+	=?iso-8859-1?Q?Lorena_del_Rosario_De_Paz_Putpa=F1a?=
+	<ldepaz@efectiva.com.pe>, Maria Del Pilar Suarez Castillo
+	<msuarez@efectiva.com.pe>
+CC: Luis Stiwar Trigoso Requejo <ltrigoso@efectiva.com.pe>, Flor de Canela
+ Briones Murrieta <fbriones@efectiva.com.pe>, Javier Panta Salhuana
+	<gpanta@efe.com.pe>, Carmen Rosa Barroso Pachapuma <cbarroso@efe.com.pe>,
+	Jose Grover Gonzales Liza <jgonzalesl@efectiva.com.pe>, Zoila Isabel Romero
+ Toribio <zromero@efectiva.com.pe>, Jose Alberto Gonzales Gallardo
+	<jgonzales@efectiva.com.pe>, Walter Eslim Linares Vasquez
+	<wlinares@efectiva.com.pe>, Gian Carlo Alva Castellanos
+	<galva@efectiva.com.pe>
+Subject: RE: PROBLEMAS CON CONCILIACION DE SAP VS BRIDGE 10 AL 13 OCT
+Thread-Topic: PROBLEMAS CON CONCILIACION DE SAP VS BRIDGE 10 AL 13 OCT
+Thread-Index: AQHcPR0HfRwz2yzy/kO6ipgjM1JCCQ==
+Importance: high
+X-Priority: 1
+Date: Tue, 14 Oct 2025 15:12:56 +0000
+Message-ID:
+	<SCZP152MB74996F0BA8536747EECD21F1E4EBA@SCZP152MB7499.LAMP152.PROD.OUTLOOK.COM>
+References:
+	<SCZP152MB7499B552C75A966C19754C90E4EAA@SCZP152MB7499.LAMP152.PROD.OUTLOOK.COM>
+ <CPWP152MB639843E59594A05782FD8C4592EBA@CPWP152MB6398.LAMP152.PROD.OUTLOOK.COM>
+In-Reply-To:
+	<CPWP152MB639843E59594A05782FD8C4592EBA@CPWP152MB6398.LAMP152.PROD.OUTLOOK.COM>
+Accept-Language: es-PE, en-US
+Content-Language: es-PE
+X-MS-Exchange-Organization-AuthAs: Internal
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-AuthSource: SCZP152MB7499.LAMP152.PROD.OUTLOOK.COM
+X-MS-Has-Attach: yes
+X-MS-Exchange-Organization-Network-Message-Id:
+	84dc1e70-0197-486c-f67b-08de0b3427e8
+X-MS-Exchange-Organization-SCL: 1
+X-MS-TNEF-Correlator:
+X-MS-Exchange-Organization-RecordReviewCfmType: 0
+msip_labels:
+x-ms-publictraffictype: Email
+authentication-results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=efe.com.pe;
+x-ms-office365-filtering-correlation-id: 84dc1e70-0197-486c-f67b-08de0b3427e8
+x-ms-traffictypediagnostic:
+	SCZP152MB7499:EE_|SCZP152MB5774:EE_|CPWP152MB6398:EE_
+x-forefront-antispam-report:
+	CIP:255.255.255.255;CTRY:;LANG:es;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:SCZP152MB7499.LAMP152.PROD.OUTLOOK.COM;PTR:;CAT:NONE;SFS:(13230040)(39142699007)(31052699007)(366016)(4013099003)(8096899003)(7053199007)(41050700001);DIR:INT;
+x-microsoft-antispam:
+	BCL:0;ARA:13230040|39142699007|31052699007|366016|4013099003|8096899003|7053199007|41050700001;
+x-ms-exchange-transport-crosstenantheadersstamped: SCZP152MB5774
+x-ms-exchange-atpmessageproperties: SA|SL
+x-ms-exchange-crosstenant-originalarrivaltime: 14 Oct 2025 15:12:56.8426 (UTC)
+x-ms-exchange-crosstenant-network-message-id:
+	84dc1e70-0197-486c-f67b-08de0b3427e8
+x-ms-exchange-crosstenant-id: 610c37a0-47cd-4531-9f35-efb5fd32a410
+x-ms-exchange-crosstenant-fromentityheader: Hosted
+x-ms-exchange-crosstenant-mailboxtype: HOSTED
+x-ms-exchange-crosstenant-userprincipalname:
+	jkArB1/S/MSWEX2+4RRPISHb2y43KhwXWVhQOjQPDK8k/0WaIHHF6Yj8CFDpqzzl0BrecnvVQCZk3uDrYqNr/g==
+x-ms-exchange-transport-endtoendlatency: 00:00:03.2754989
+x-ms-exchange-processed-by-bccfoldering: 15.20.9203.007
+x-ms-exchange-crosstenant-authsource: SCZP152MB7499.LAMP152.PROD.OUTLOOK.COM
+x-ms-exchange-crosstenant-authas: Internal
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910005)(944506478)(944626604)(920097)(425001)(930097)(140003)(1420198);
+X-Microsoft-Antispam-Message-Info:
+	2+n8xnZWTaz7DUQ2fLH0OGAwfr5R/xKpaMP0axLE8MgLdMfJDya1XcOKRUTuRC5DQ1eRp6iSPvTJCT85RsxpJwTkquIq9Al1aROeq9AD+ty9ZEIO9Ocm0IlUgKb8nGKxmmxM85Fit0tExqPRaRBpBddB5cg5MkCblUgKHBNbSdSMdaFMz0Y3pcHo4hwFLekLSNoYmcpk5Bb6qE7MjoAnEtLBYRiGkC4MKVRNxWmWmweyUy5Q7+HCuEe2T0d2zsHR6VRqj9VCfnMpoc3J8ft82VlD7x/Jo3YfzbLc92Ytu25/RfgEOcLs5o3nhRt9SPArJ2X36gD0t4ZXXA2v/MUly8Dtx2R76M0kroKB0PxXZWQp6bJ4PvO5tUQw8ZdblWtepTcXAuh9cT3c+w99RCcPwfrYAiQqhDp+wtODGO1VuNIn4z7QlGA5UMXxR6PYEEzR8bEw/thOY4ABy36zDWu7WAK26fCqi7aAtOdxLKN7Jy5IznwfLqHyhPKfuAHnzz44S4+XxWpMPk3zQs51AOUAO1cwt8/fn2Y2YjXGQA/J694q/eTAcP6Ara3dutgXes4ksFqtJ7U2QS+rdGdeMDPzEGcFjLlazi1k9P9WH/hcvjuV2wRNxbNWQqBQq2rDVwkWXHVF+9nQUva30t3tzNtBTpSNNG6oNmCo5WuuKxH902xXB72qKljZx4da3SPlrLoqy+XaZWy0esAFLYcin0RuotD7K9e+/ou6sFRuU5w93r9d/mkkenhhqN0JKhsTNJddjLd0JpXrknPiPJtfc74Ql7h8YA/rwoPLTxkkqikgiUw=
+Content-Type: multipart/related;
+	boundary="_007_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_";
+	type="multipart/alternative"
+MIME-Version: 1.0
+
+--_007_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_
+Content-Type: multipart/alternative;
+	boundary="_000_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_"
+
+--_000_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_
+Content-Type: text/plain; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+
+Diego buen dia,
+
+acabo de conciliar los movimientos,
+
+veo que hay dos que no se han procesado enSAP, favor tu apoyo con el reproc=
+eso.
+
+[cid:6bf33c26-847b-4604-bf6c-f274b9ff5e80]
+
+
+
+Cordialmente.
+
+Jose A. Vicente Mej=EDa. | Contabilidad | Grupo EFE
+
+Lima Central Tower Av. El Derby N=B0 254 Oficina 2105 - Santiago de Surco
+
+ [cid:a383378e-07fd-4b7a-a79c-ee8c362b4842]
+
+________________________________
+De: Diego Vasquez Araujo <dvasqueza@efe.com.pe>
+Enviado: lunes, 13 de octubre de 2025 21:15
+Para: Jose Augusto Vicente Mejia <jvicente@efe.com.pe>; Ope Especiales <ope=
+.especiales@efectiva.com.pe>; Lorena del Rosario De Paz Putpa=F1a <ldepaz@e=
+fectiva.com.pe>; Maria Del Pilar Suarez Castillo <msuarez@efectiva.com.pe>
+Cc: Luis Stiwar Trigoso Requejo <ltrigoso@efectiva.com.pe>; Flor de Canela =
+Briones Murrieta <fbriones@efectiva.com.pe>; Javier Panta Salhuana <gpanta@=
+efe.com.pe>; Carmen Rosa Barroso Pachapuma <cbarroso@efe.com.pe>; Jose Grov=
+er Gonzales Liza <jgonzalesl@efectiva.com.pe>; Zoila Isabel Romero Toribio =
+<zromero@efectiva.com.pe>; Jose Alberto Gonzales Gallardo <jgonzales@efecti=
+va.com.pe>; Walter Eslim Linares Vasquez <wlinares@efectiva.com.pe>; Gian C=
+arlo Alva Castellanos <galva@efectiva.com.pe>
+Asunto: RE: PROBLEMAS CON CONCILIACION DE SAP VS BRIDGE 10 AL 12 OCT
+
+Buenas noches estimado Jos=E9,
+
+De acuerdo a lo revisado, por error de comunicaci=F3n con SAP (Por temas de=
+ mantenimiento en SAP Producci=F3n) al momento de replicar las remesas de B=
+MC a SAP hubo un error de comunicaci=F3n,
+
+Ante ello, se han reprocesado las remesas pendientes a SAP, por favor tu va=
+lidaci=F3n, de tener o faltar alguna diferencia por favor detallar,
+
+Quedamos atentos,
+
+Saludos.
+
+Diego V=E1squez Araujo
+Analista de Continuidad TI
+Av. El Derby 254 Of. 2104 - Surco
+[cid:48928ad1-42b6-4e85-b1a5-259bd4eff9e5]
+________________________________
+De: Jose Augusto Vicente Mejia <jvicente@efe.com.pe>
+Enviado: lunes, 13 de octubre de 2025 13:16
+Para: Ope Especiales <ope.especiales@efectiva.com.pe>; Lorena del Rosario D=
+e Paz Putpa=F1a <ldepaz@efectiva.com.pe>; Maria Del Pilar Suarez Castillo <=
+msuarez@efectiva.com.pe>
+Cc: Luis Stiwar Trigoso Requejo <ltrigoso@efectiva.com.pe>; Flor de Canela =
+Briones Murrieta <fbriones@efectiva.com.pe>; Javier Panta Salhuana <gpanta@=
+efe.com.pe>; Diego Vasquez Araujo <dvasqueza@efe.com.pe>; Carmen Rosa Barro=
+so Pachapuma <cbarroso@efe.com.pe>; Jose Grover Gonzales Liza <jgonzalesl@e=
+fectiva.com.pe>; Zoila Isabel Romero Toribio <zromero@efectiva.com.pe>; Jos=
+e Alberto Gonzales Gallardo <jgonzales@efectiva.com.pe>; Walter Eslim Linar=
+es Vasquez <wlinares@efectiva.com.pe>
+Asunto: PROBLEMAS CON CONCILIACION DE SAP VS BRIDGE 10 AL 12 OCT
+
+Estimados buen d=EDa,
+
+se reporta problemas e incidencias con Bridge y SAP por tal motivo no se ha=
+ reportado aun las remesas unificadas ni las variaciones de saldos.
+
+El problema ya fue reportado a sistemas y estamos a la espera de la regular=
+izaci=F3n, en cuanto se actualice y regularice proceder=E9 a reportar con l=
+os saldos e importes correctos.
+
+
+
+
+Cordialmente.
+
+Jose A. Vicente Mej=EDa. | Contabilidad | Grupo EFE
+
+Lima Central Tower Av. El Derby N=B0 254 Oficina 2105 - Santiago de Surco
+
+ [cid:1cf60a4f-092d-43a1-beca-327620da8115]
+
+________________________________
+Equilibrio Efectivo: Si recibes este correo fuera de tu jornada laboral o d=
+entro del per=EDodo de desconexi=F3n digital, podr=E1s gestionarlo al reini=
+cio de tus funciones.
+________________________________
+Equilibrio Efectivo: Si recibes este correo fuera de tu jornada laboral o d=
+entro del per=EDodo de desconexi=F3n digital, podr=E1s gestionarlo al reini=
+cio de tus funciones.
+
+--_000_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_
+Content-Type: text/html; charset="iso-8859-1"
+Content-Transfer-Encoding: quoted-printable
+
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Diso-8859-=
+1">
+<style type=3D"text/css" style=3D"display:none;"> P {margin-top:0;margin-bo=
+ttom:0;} </style>
+</head>
+<body dir=3D"ltr">
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);" clas=
+s=3D"elementToProof">
+<br>
+</div>
+<div class=3D"elementToProof" id=3D"Signature">
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);" clas=
+s=3D"elementToProof">
+Diego buen dia,</div>
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);" clas=
+s=3D"elementToProof">
+<br>
+</div>
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);" clas=
+s=3D"elementToProof">
+acabo de conciliar los movimientos,</div>
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);" clas=
+s=3D"elementToProof">
+<br>
+</div>
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);" clas=
+s=3D"elementToProof">
+veo que hay dos que no se han procesado enSAP, favor tu apoyo con el reproc=
+eso.</div>
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);" clas=
+s=3D"elementToProof">
+<br>
+</div>
+<div style=3D"font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, =
+Calibri, Helvetica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+<img size=3D"22382" style=3D"max-width: 1229px;" data-outlook-trace=3D"F:1|=
+T:1" src=3D"cid:6bf33c26-847b-4604-bf6c-f274b9ff5e80"></div>
+<div style=3D"background-color: rgb(255, 255, 255); margin-top: 16px; margi=
+n-bottom: 16px;" class=3D"elementToProof">
+</div>
+<div style=3D"font-family: Calibri, Arial, Helvetica, sans-serif; font-size=
+: 12pt; color: rgb(0, 0, 0);" class=3D"elementToProof">
+<span style=3D"background-color: rgb(255, 255, 255);"><br>
+</span></div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof">
+<div style=3D"margin: 16px 0px;" class=3D"elementToProof"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin-top: 16px; margi=
+n-bottom: 16px; font-family: Calibri, &quot;sans-serif&quot;; font-size: 21=
+.3333px; color: rgb(31, 73, 125);" class=3D"elementToProof">
+<span style=3D"background-color: rgb(255, 255, 255);"><b><br>
+</b></span></div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin-top: 16px; margi=
+n-bottom: 16px; font-family: Calibri, Arial, Helvetica, sans-serif; font-si=
+ze: 12pt; color: rgb(0, 0, 0);" class=3D"elementToProof">
+<span style=3D"background-color: rgb(255, 255, 255);"><br>
+</span></div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 16px 0px;" clas=
+s=3D"elementToProof">
+<div style=3D"background-color: rgb(255, 255, 255); margin: 0px;" class=3D"=
+elementToProof">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style=3D"background-color: rgb(255, 255, 255); margin-top: 16px; margi=
+n-bottom: 16px; font-family: Calibri, Arial, Helvetica, sans-serif; font-si=
+ze: 9pt; color: rgb(31, 73, 125);" class=3D"elementToProof">
+<b>Cordialmente.</b></div>
+<p style=3D"margin-top: 1em; margin-bottom: 1em;" class=3D"elementToProof">=
+<span style=3D"font-family: Calibri, Arial, Helvetica, sans-serif; font-siz=
+e: 9pt; color: rgb(31, 73, 125); background-color: white;"><b>Jose A. Vicen=
+te Mej=EDa. | Contabilidad | Grupo EFE</b></span></p>
+<p style=3D"text-align: left; line-height: 12pt; background-color: rgb(255,=
+ 255, 255); margin: 0cm;" class=3D"elementToProof">
+<span style=3D"font-family: &quot;Calibri Light&quot;, sans-serif; font-siz=
+e: 10pt; color: rgb(0, 0, 0);">Lima Central Tower Av. El Derby N=B0 254 Ofi=
+cina 2105 - Santiago de Surco</span></p>
+<p style=3D"text-align: left; line-height: 12pt; background-color: rgb(255,=
+ 255, 255); margin: 0cm;" class=3D"elementToProof">
+<span style=3D"font-family: Arial, sans-serif; font-size: 11pt; color: gray=
+;">&nbsp;<img style=3D"width: 3.3in; height: 0.4583in; max-width: 720px; mi=
+n-width: auto; min-height: auto; margin: 0px;" height=3D"43" width=3D"316" =
+data-outlook-trace=3D"F:1|T:1" src=3D"cid:a383378e-07fd-4b7a-a79c-ee8c362b4=
+842"></span></p>
+<div style=3D"font-family: Calibri, Arial, Helvetica, sans-serif; font-size=
+: 12pt; color: rgb(0, 0, 0);" class=3D"elementToProof">
+<br>
+</div>
+</div>
+<div id=3D"appendonsend"></div>
+<hr style=3D"display:inline-block;width:98%" tabindex=3D"-1">
+<div id=3D"divRplyFwdMsg" dir=3D"ltr"><font face=3D"Calibri, sans-serif" st=
+yle=3D"font-size:11pt" color=3D"#000000"><b>De:</b> Diego Vasquez Araujo &l=
+t;dvasqueza@efe.com.pe&gt;<br>
+<b>Enviado:</b> lunes, 13 de octubre de 2025 21:15<br>
+<b>Para:</b> Jose Augusto Vicente Mejia &lt;jvicente@efe.com.pe&gt;; Ope Es=
+peciales &lt;ope.especiales@efectiva.com.pe&gt;; Lorena del Rosario De Paz =
+Putpa=F1a &lt;ldepaz@efectiva.com.pe&gt;; Maria Del Pilar Suarez Castillo &=
+lt;msuarez@efectiva.com.pe&gt;<br>
+<b>Cc:</b> Luis Stiwar Trigoso Requejo &lt;ltrigoso@efectiva.com.pe&gt;; Fl=
+or de Canela Briones Murrieta &lt;fbriones@efectiva.com.pe&gt;; Javier Pant=
+a Salhuana &lt;gpanta@efe.com.pe&gt;; Carmen Rosa Barroso Pachapuma &lt;cba=
+rroso@efe.com.pe&gt;; Jose Grover Gonzales Liza &lt;jgonzalesl@efectiva.com=
+.pe&gt;;
+ Zoila Isabel Romero Toribio &lt;zromero@efectiva.com.pe&gt;; Jose Alberto =
+Gonzales Gallardo &lt;jgonzales@efectiva.com.pe&gt;; Walter Eslim Linares V=
+asquez &lt;wlinares@efectiva.com.pe&gt;; Gian Carlo Alva Castellanos &lt;ga=
+lva@efectiva.com.pe&gt;<br>
+<b>Asunto:</b> RE: PROBLEMAS CON CONCILIACION DE SAP VS BRIDGE 10 AL 12 OCT=
+</font>
+<div>&nbsp;</div>
+</div>
+<style type=3D"text/css" style=3D"display:none">
+<!--
+p
+	{margin-top:0;
+	margin-bottom:0}
+-->
+</style>
+<div dir=3D"ltr">
+<div class=3D"x_elementToProof" style=3D"font-family:Aptos,Aptos_EmbeddedFo=
+nt,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:=
+rgb(0,0,0)">
+Buenas noches estimado Jos=E9,<br>
+<br>
+De acuerdo a lo revisado, por error de comunicaci=F3n con SAP (Por temas de=
+ mantenimiento en SAP Producci=F3n) al momento de replicar las remesas de B=
+MC a SAP hubo un error de comunicaci=F3n,&nbsp;</div>
+<div class=3D"x_elementToProof" style=3D"font-family:Aptos,Aptos_EmbeddedFo=
+nt,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:=
+rgb(0,0,0)">
+<br>
+</div>
+<div class=3D"x_elementToProof" style=3D"font-family:Aptos,Aptos_EmbeddedFo=
+nt,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:=
+rgb(0,0,0)">
+Ante ello, se han reprocesado las remesas pendientes a SAP, por favor tu va=
+lidaci=F3n, de tener o faltar alguna diferencia por favor detallar,<br>
+<br>
+Quedamos atentos,<br>
+<br>
+Saludos.</div>
+<div class=3D"x_elementToProof" id=3D"x_Signature">
+<div class=3D"x_elementToProof" style=3D"font-family:Aptos,Aptos_EmbeddedFo=
+nt,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:=
+rgb(0,0,0)">
+<br>
+</div>
+<div class=3D"x_elementToProof" style=3D"text-align:left; text-indent:0px; =
+margin:0px; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibr=
+i,Helvetica,sans-serif; font-size:11pt; color:rgb(0,0,0)">
+<b>Diego V=E1squez Araujo</b></div>
+<div class=3D"x_elementToProof" style=3D"text-align:left; text-indent:0px; =
+margin:0px; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibr=
+i,Helvetica,sans-serif; color:rgb(0,0,0)">
+<span style=3D"font-size:14.6667px; background-color:rgb(255,255,255)">Anal=
+ista de Continuidad TI<br>
+</span><span style=3D"font-size:11pt; background-color:rgb(255,255,255)">Av=
+. El Derby 254 Of. 2104 - Surco</span></div>
+<div class=3D"x_elementToProof" style=3D"text-align:left; text-indent:0px; =
+margin:0px; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibr=
+i,Helvetica,sans-serif; font-size:12pt; color:rgb(0,0,0)">
+<img height=3D"68" width=3D"599" id=3D"x_image_0_0" style=3D"width:599px; h=
+eight:68px" data-outlook-trace=3D"F:8|T:8" src=3D"cid:48928ad1-42b6-4e85-b1=
+a5-259bd4eff9e5"></div>
+</div>
+<div id=3D"x_appendonsend"></div>
+<hr tabindex=3D"-1" style=3D"display:inline-block; width:98%">
+<div id=3D"x_divRplyFwdMsg" dir=3D"ltr"><font face=3D"Calibri, sans-serif" =
+color=3D"#000000" style=3D"font-size:11pt"><b>De:</b> Jose Augusto Vicente =
+Mejia &lt;jvicente@efe.com.pe&gt;<br>
+<b>Enviado:</b> lunes, 13 de octubre de 2025 13:16<br>
+<b>Para:</b> Ope Especiales &lt;ope.especiales@efectiva.com.pe&gt;; Lorena =
+del Rosario De Paz Putpa=F1a &lt;ldepaz@efectiva.com.pe&gt;; Maria Del Pila=
+r Suarez Castillo &lt;msuarez@efectiva.com.pe&gt;<br>
+<b>Cc:</b> Luis Stiwar Trigoso Requejo &lt;ltrigoso@efectiva.com.pe&gt;; Fl=
+or de Canela Briones Murrieta &lt;fbriones@efectiva.com.pe&gt;; Javier Pant=
+a Salhuana &lt;gpanta@efe.com.pe&gt;; Diego Vasquez Araujo &lt;dvasqueza@ef=
+e.com.pe&gt;; Carmen Rosa Barroso Pachapuma &lt;cbarroso@efe.com.pe&gt;;
+ Jose Grover Gonzales Liza &lt;jgonzalesl@efectiva.com.pe&gt;; Zoila Isabel=
+ Romero Toribio &lt;zromero@efectiva.com.pe&gt;; Jose Alberto Gonzales Gall=
+ardo &lt;jgonzales@efectiva.com.pe&gt;; Walter Eslim Linares Vasquez &lt;wl=
+inares@efectiva.com.pe&gt;<br>
+<b>Asunto:</b> PROBLEMAS CON CONCILIACION DE SAP VS BRIDGE 10 AL 12 OCT</fo=
+nt>
+<div>&nbsp;</div>
+</div>
+<style type=3D"text/css" style=3D"display:none">
+<!--
+p
+	{margin-top:0;
+	margin-bottom:0}
+-->
+</style>
+<div dir=3D"ltr">
+<div class=3D"x_x_elementToProof" style=3D"font-family:Aptos,Aptos_Embedded=
+Font,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; colo=
+r:rgb(0,0,0)">
+Estimados buen d=EDa,</div>
+<div class=3D"x_x_elementToProof" style=3D"font-family:Aptos,Aptos_Embedded=
+Font,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; colo=
+r:rgb(0,0,0)">
+<br>
+</div>
+<div class=3D"x_x_elementToProof" style=3D"font-family:Aptos,Aptos_Embedded=
+Font,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; colo=
+r:rgb(0,0,0)">
+se reporta problemas e incidencias con Bridge y SAP por tal motivo no se ha=
+ reportado aun las remesas unificadas ni las variaciones de saldos.</div>
+<div class=3D"x_x_elementToProof" style=3D"font-family:Aptos,Aptos_Embedded=
+Font,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; colo=
+r:rgb(0,0,0)">
+<br>
+</div>
+<div class=3D"x_x_elementToProof" style=3D"font-family:Aptos,Aptos_Embedded=
+Font,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; colo=
+r:rgb(0,0,0)">
+El problema ya fue reportado a sistemas y estamos a la espera de la regular=
+izaci=F3n, en cuanto se actualice y regularice proceder=E9 a reportar con l=
+os saldos e importes correctos.</div>
+<div id=3D"x_x_Signature">
+<div style=3D"font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Cali=
+bri,Helvetica,sans-serif; font-size:12pt; color:rgb(0,0,0)">
+<br>
+</div>
+<div style=3D"font-family:Calibri,Arial,Helvetica,sans-serif; font-size:12p=
+t; color:rgb(0,0,0)">
+<span style=3D"background-color:rgb(255,255,255)"><br>
+</span></div>
+<div style=3D"background-color:rgb(255,255,255); margin-top:16px; margin-bo=
+ttom:16px; font-family:Calibri,&quot;sans-serif&quot;; font-size:21.3333px;=
+ color:rgb(31,73,125)">
+<span style=3D"background-color:rgb(255,255,255)"><b><br>
+</b></span></div>
+<div style=3D"background-color:rgb(255,255,255); margin-top:16px; margin-bo=
+ttom:16px; font-family:Calibri,Arial,Helvetica,sans-serif; font-size:12pt; =
+color:rgb(0,0,0)">
+<span style=3D"background-color:rgb(255,255,255)"><br>
+</span></div>
+<div style=3D"background-color:rgb(255,255,255); margin-top:16px; margin-bo=
+ttom:16px; font-family:Calibri,Arial,Helvetica,sans-serif; font-size:9pt; c=
+olor:rgb(31,73,125)">
+<b>Cordialmente.</b></div>
+<p style=3D"margin-top:1em; margin-bottom:1em"><span style=3D"font-family:C=
+alibri,Arial,Helvetica,sans-serif; font-size:9pt; color:rgb(31,73,125); bac=
+kground-color:white"><b>Jose A. Vicente Mej=EDa. | Contabilidad | Grupo EFE=
+</b></span></p>
+<p style=3D"text-align:left; line-height:12pt; background-color:rgb(255,255=
+,255); margin:0cm">
+<span style=3D"font-family:&quot;Calibri Light&quot;,sans-serif; font-size:=
+10pt; color:rgb(0,0,0)">Lima Central Tower Av. El Derby N=B0 254 Oficina 21=
+05 - Santiago de Surco</span></p>
+<p style=3D"text-align:left; line-height:12pt; background-color:rgb(255,255=
+,255); margin:0cm">
+<span style=3D"font-family:Arial,sans-serif; font-size:11pt; color:gray">&n=
+bsp;<img height=3D"43" width=3D"316" style=3D"width:3.3in; height:0.4583in;=
+ max-width:720px; min-width:auto; min-height:auto; margin:0px" data-outlook=
+-trace=3D"F:3|T:3" src=3D"cid:1cf60a4f-092d-43a1-beca-327620da8115"></span>=
+</p>
+<div style=3D"font-family:Calibri,Arial,Helvetica,sans-serif; font-size:12p=
+t; color:rgb(0,0,0)">
+<br>
+</div>
+</div>
+<hr>
+<h6><b>Equilibrio Efectivo:</b> Si recibes este correo fuera de tu jornada =
+laboral o dentro del per=EDodo de desconexi=F3n digital, podr=E1s gestionar=
+lo al reinicio de tus funciones.
+</h6>
+</div>
+</div>
+<hr>
+<h6><b>Equilibrio Efectivo:</b> Si recibes este correo fuera de tu jornada =
+laboral o dentro del per=EDodo de desconexi=F3n digital, podr=E1s gestionar=
+lo al reinicio de tus funciones.
+</h6>
+</body>
+</html>
+
+--_000_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_--
+
+--_007_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_
+Content-Type: image/png; name="Outlook-r30tssc2.png"
+Content-Description: Outlook-r30tssc2.png
+Content-Disposition: inline; filename="Outlook-r30tssc2.png"; size=10615;
+	creation-date="Mon, 13 Oct 2025 18:16:53 GMT";
+	modification-date="Tue, 14 Oct 2025 15:13:00 GMT"
+Content-ID: <1cf60a4f-092d-43a1-beca-327620da8115>
+Content-Transfer-Encoding: base64
+
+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
+RK5CYII=
+
+--_007_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_
+Content-Type: image/png; name="Outlook-h02eehj3.png"
+Content-Description: Outlook-h02eehj3.png
+Content-Disposition: inline; filename="Outlook-h02eehj3.png"; size=32849;
+	creation-date="Tue, 14 Oct 2025 02:15:16 GMT";
+	modification-date="Tue, 14 Oct 2025 15:13:00 GMT"
+Content-ID: <48928ad1-42b6-4e85-b1a5-259bd4eff9e5>
+Content-Transfer-Encoding: base64
+
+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
+AElFTkSuQmCC
+
+--_007_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_
+Content-Type: image/png; name="image.png"
+Content-Description: image.png
+Content-Disposition: inline; filename="image.png"; size=22625;
+	creation-date="Tue, 14 Oct 2025 15:12:19 GMT";
+	modification-date="Tue, 14 Oct 2025 15:13:00 GMT"
+Content-ID: <6bf33c26-847b-4604-bf6c-f274b9ff5e80>
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAABqUAAABxCAIAAADTUz73AAAQAElEQVR4Aey9z48kSXbfadn/xJ4W
+4CFiGnWoPyDyTAiIRAsoQEADuvSplAkQEJBJsWZILWuWZI3YwymSmVxRWGSQi9UWtCNsQwIKUCMD
+WGCvGYc9CXUo9WQI0J8gzvRoNFXNCX2fPTNzc3czD4/w+OER+a2y8HA3e/bs2cef/XALd89Pfud3
+fue3f/u3F/xHAodGwBhzaCbTXhJYHKvf7r1eezeg5859uHwO1/I9ugSh7RE+iyaBjRBgK94Ixo0r
+OY7zsnEsFYWkVAHCQxLYI4FP0CAZSIAESIAESIAESIAESIAEHicB1poESIAESIAESOD4CHC97/jO
+KWtEAiRAAiRAAl0JMD8JkAAJkAAJkAAJkAAJkMDhEuB63+GeO1pOArsmwPJIgARIgARIgARIgARI
+gARIgARIgAT6T6Drel//a0gLSYAESIAESIAESIAESIAESIAESIAEuhJgfhIggcMhwPW+wzlXtJQE
+SIAESIAESIAESIAE+kaA9pAACZAACZAACfSPANf7+ndOaBEJkAAJkAAJHDoB2k8CJEACJEACJEAC
+JEACJLA/Alzv2x97lkwCj40A60sCJEACJEACJEACJEACJEACJEACJLB9Avte79t+DVkCCZAACZAA
+CZAACZAACZAACZAACZDAvgmwfBIggd0R4Hrf7lizJBIgARIgARIgARIgARIggTIBHpEACZAACZAA
+CWyeANf7Ns+UGkmABEiABEiABLoRYG4SIAESIAESIAESIAESIIH1CXC9b312zEkCJLBbAiyNBEiA
+BEiABEiABEiABEiABEiABEhgOYFDX+9bXkNKkAAJkAAJkAAJkAAJkAAJkAAJkAAJHDoB2k8CJNCe
+ANf72rOiJAmQAAmQAAmQAAmQAAmQQL8I0BoSIAESIAESIIE6Aa731ZkwhgRIgARIgARI4LAJ0HoS
+IAESIAESIAESIAESeMwEuN73mM8+604Cj4sAa0sCJEACJEACJEACJEACJEACJEACj4HAY1/vewzn
+mHUkARIgARIgARIgARIgARIgARIggcdOgPUngcdEgOt9j+lss64kQAIkQAIkQAIkQAIkQAIxAe6T
+AAmQAAmQwDES4HrfMZ5V1okESIAESIAESKALAeYlARIgARIgARIgARIggUMmwPW+Qz57tJ0ESGCX
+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
+ARtxj+0pOVw+h2v59s7mUs2EthQRBUig5wTYivt5gnhe2pwXUmpD6XhkuIjUbwKffO973+vnSiSt
+IgESIAESIAESIAESIAESIAESOCQCtJUESIAESKAfBML9ff0wh1aQAAmQAAmQAAmQAAkcGQFWhwRI
+gARIgARIgARIYLcEuN63W94sjQRIgARIQAlwSwIkQAIkQAIkQAIkQAIkQAIksB0CXO/bDldqXY8A
+c5EACZAACZAACZAACZAACZAACZAACRw/AdZwuwS43rddvtROAiRAAiRAAiRAAiRAAiRAAiTQjgCl
+SIAESIAENkOA632b4UgtJEACJEACJEACJEAC2yFArSRAAiRAAiRAAiRAAqsR4HrfarwoTQIkQAIk
+0A8CtIIESIAESIAESIAESIAESIAESCBNgOt9aS6MPUwCtJoESIAESIAESIAESIAESIAESIAESOD4
+CbCGzQS43tfMh6kkQAIkQAIkQAIkQAIkQAIkQAKHQYBWkgAJkAAJKAGu9ykHbkmABEiABEiABEiA
+BI6TAGtFAiRAAiRAAiRAAo+NANf7HtsZZ31JgARIgASEAD8kQAIkQAIkQAIkQAIkQAIkcKwE/gcA
+AAD//1bHbvgAAAAGSURBVAMAkBhyMszJMvYAAAAASUVORK5CYII=
+
+--_007_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_
+Content-Type: image/png; name="Outlook-yvdtgx1a.png"
+Content-Description: Outlook-yvdtgx1a.png
+Content-Disposition: inline; filename="Outlook-yvdtgx1a.png"; size=10615;
+	creation-date="Tue, 14 Oct 2025 15:12:56 GMT";
+	modification-date="Tue, 14 Oct 2025 15:13:00 GMT"
+Content-ID: <a383378e-07fd-4b7a-a79c-ee8c362b4842>
+Content-Transfer-Encoding: base64
+
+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
+RK5CYII=
+
+--_007_SCZP152MB74996F0BA8536747EECD21F1E4EBASCZP152MB7499LAMP_--

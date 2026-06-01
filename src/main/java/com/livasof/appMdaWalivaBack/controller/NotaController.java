@@ -61,12 +61,18 @@ public class NotaController {
         this.service.deshabilitarNotaPorKrecord(idNota,ticket);
         return new ResponseEntity<>(HttpStatus.NO_CONTENT);
     }
-    @GetMapping("/listarNotasActivasPorKrecord/{ticket}")
-    public ResponseEntity<List<NotaDTO>> listarNotasActivasPorKrecord(@PathVariable("ticket") String ticket){
-        List<NotaDTO> lstNota =  this.service.listarNotasActivasPorKrecord(ticket).stream().map(this::convertToDto).toList();
+    @GetMapping("/listarNotasActivasPorKrecord/{idKrecord}")
+    public ResponseEntity<List<NotaDTO>> listarNotasActivasPorKrecord(@PathVariable("idKrecord") Integer idKrecord){
+        List<NotaDTO> lstNota =  this.service.listarNotasActivasPorKrecord(idKrecord).stream().map(this::convertToDto).toList();
         return new ResponseEntity<>(lstNota, HttpStatus.OK);
     }
 
+  //Obtener Notas de Monitoreo
+    @GetMapping("/obtenerNotasMonitoreo/{idKrecord}")
+    public ResponseEntity<List<NotaDTO>> obtenerNotasMonitoreo(@PathVariable("idKrecord") Integer idKrecord){
+        List<NotaDTO> lstNota =  this.service.obtenerNotasMonitoreo(idKrecord).stream().map(this::convertToDto).toList();
+        return new ResponseEntity<>(lstNota, HttpStatus.OK);
+    }
 
     private NotaDTO convertToDto(Nota objNota){
         return mapper.map(objNota, NotaDTO.class);

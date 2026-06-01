@@ -8,6 +8,6 @@ import java.util.List;
 
 public interface ICategoriaRepo extends IGenericRepo<Categoria,Integer>{
 
-    @Query(value = "select * from categoria ca where ca.estadoreg = true order by ca.id_categoria asc",nativeQuery = true)
+    @Query(value = "select * from categoria ca where ca.estadoreg = true order by ca.description asc",nativeQuery = true)
     List<Categoria> listarCategoriaActivas();
 }
